@@ -1,0 +1,2042 @@
+{
+  "dbInitialized": true,
+  "dataVersion": 12,
+  "users": [
+    {
+      "id": "own-f014aacc",
+      "name": "Nouman Khan",
+      "email": "ainouman236@gmail.com",
+      "phone": "+923331596574",
+      "role": "admin",
+      "adminRole": "Super Admin",
+      "isActive": true,
+      "addresses": [],
+      "passwordHash": "cd5ab7552c7ba87bd1a450815d3d89dd:87a016ef0992e08931f5ded4a872aee353318f8cdbe85249e5c80c6a1c69804a100a7d1ae19e8d86ad40c9be76a6383c329a7a2bfb2d9c0ff6979fd989a608a0",
+      "recoveryKeyHash": "cd3ebce5ab9d865226c47788b7b91c9a:d530715f435c31ac47d03129cc20f49e54f8168b23bb714a5f3eb8c40a1cf1bce031097bb88d5f76c5dcf1efa3b1fa7df118eead4a3a76d4b7d2bbfb083a9651",
+      "tokenVersion": 2,
+      "mustChangeAccessCode": false,
+      "createdAt": "2026-12-07T16:05:47.244Z",
+      "lastLoginAt": "2026-12-11T08:04:36.272Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-default-1",
+      "name": "Men's Unstitched Suits",
+      "slug": "men-s-unstitched-suits",
+      "gender": "men",
+      "parentId": null,
+      "description": "Long-staple Egyptian Giza cottons and seasonal unstitched suiting.",
+      "imageUrl": "/src/assets/images/men_ivory_kurta_1794846849691.jpg",
+      "displayOrder": 1,
+      "isActive": true,
+      "seoTitle": "Men's Unstitched Suits | EHSAN COLLECTION",
+      "seoDescription": "Long-staple Egyptian Giza cottons and seasonal unstitched suiting.",
+      "createdAt": "2026-12-07T16:05:38.315Z",
+      "updatedAt": "2026-12-07T16:05:38.315Z"
+    },
+    {
+      "id": "cat-default-2",
+      "name": "Men's Stitched Clothing",
+      "slug": "men-s-stitched-clothing",
+      "gender": "men",
+      "parentId": null,
+      "description": "Precision ready-to-wear stitched shalwar kameez sets.",
+      "imageUrl": "/src/assets/images/men_ivory_kurta_1794846849691.jpg",
+      "displayOrder": 2,
+      "isActive": true,
+      "seoTitle": "Men's Stitched Clothing | EHSAN COLLECTION",
+      "seoDescription": "Precision ready-to-wear stitched shalwar kameez sets.",
+      "createdAt": "2026-12-07T16:05:38.315Z",
+      "updatedAt": "2026-12-07T16:05:38.315Z"
+    },
+    {
+      "id": "cat-default-3",
+      "name": "Men's Casual Wear",
+      "slug": "men-s-casual-wear",
+      "gender": "men",
+      "parentId": null,
+      "description": "Everyday textured slub cotton kurtas crafted for breathability.",
+      "imageUrl": "/src/assets/images/men_charcoal_kurta_1794846851424.jpg",
+      "displayOrder": 3,
+      "isActive": true,
+      "seoTitle": "Men's Casual Wear | EHSAN COLLECTION",
+      "seoDescription": "Everyday textured slub cotton kurtas crafted for breathability.",
+      "createdAt": "2026-12-07T16:05:38.315Z",
+      "updatedAt": "2026-12-07T16:05:38.315Z"
+    },
+    {
+      "id": "cat-default-4",
+      "name": "Men's Formal Wear",
+      "slug": "men-s-formal-wear",
+      "gender": "men",
+      "parentId": null,
+      "description": "Raw silk Prince coats, sherwanis, and ceremonial tailoring.",
+      "imageUrl": "/src/assets/images/men_emerald_coat_1794846850512.jpg",
+      "displayOrder": 4,
+      "isActive": true,
+      "seoTitle": "Men's Formal Wear | EHSAN COLLECTION",
+      "seoDescription": "Raw silk Prince coats, sherwanis, and ceremonial tailoring.",
+      "createdAt": "2026-12-07T16:05:38.315Z",
+      "updatedAt": "2026-12-07T16:05:38.315Z"
+    },
+    {
+      "id": "cat-default-5",
+      "name": "Men's Premium Collection",
+      "slug": "men-s-premium-collection",
+      "gender": "men",
+      "parentId": null,
+      "description": "Heirloom boski silk paired with woven jamawar waistcoats.",
+      "imageUrl": "/src/assets/images/men_boski_waistcoat_1794846851748.jpg",
+      "displayOrder": 5,
+      "isActive": true,
+      "seoTitle": "Men's Premium Collection | EHSAN COLLECTION",
+      "seoDescription": "Heirloom boski silk paired with woven jamawar waistcoats.",
+      "createdAt": "2026-12-07T16:05:38.315Z",
+      "updatedAt": "2026-12-07T16:05:38.315Z"
+    },
+    {
+      "id": "cat-default-6",
+      "name": "Women's Unstitched Suits",
+      "slug": "women-s-unstitched-suits",
+      "gender": "women",
+      "parentId": null,
+      "description": "Three-piece Swiss voile lawn and embroidered chiffon ensembles.",
+      "imageUrl": "/src/assets/images/women_ivory_lawn_1794846852101.jpg",
+      "displayOrder": 6,
+      "isActive": true,
+      "seoTitle": "Women's Unstitched Suits | EHSAN COLLECTION",
+      "seoDescription": "Three-piece Swiss voile lawn and embroidered chiffon ensembles.",
+      "createdAt": "2026-12-07T16:05:38.315Z",
+      "updatedAt": "2026-12-07T16:05:38.315Z"
+    },
+    {
+      "id": "cat-default-7",
+      "name": "Women's Stitched Suits",
+      "slug": "women-s-stitched-suits",
+      "gender": "women",
+      "parentId": null,
+      "description": "Tailored velvet and pashmina shawl winter ensembles.",
+      "imageUrl": "/src/assets/images/women_velvet_shawl_1794846853718.jpg",
+      "displayOrder": 7,
+      "isActive": true,
+      "seoTitle": "Women's Stitched Suits | EHSAN COLLECTION",
+      "seoDescription": "Tailored velvet and pashmina shawl winter ensembles.",
+      "createdAt": "2026-12-07T16:05:38.315Z",
+      "updatedAt": "2026-12-07T16:05:38.315Z"
+    },
+    {
+      "id": "cat-default-8",
+      "name": "Women's Casual Wear",
+      "slug": "women-s-casual-wear",
+      "gender": "women",
+      "parentId": null,
+      "description": "Refined daytime cambric and tonal botanical pret.",
+      "imageUrl": "/src/assets/images/women_ivory_lawn_1794846852101.jpg",
+      "displayOrder": 8,
+      "isActive": true,
+      "seoTitle": "Women's Casual Wear | EHSAN COLLECTION",
+      "seoDescription": "Refined daytime cambric and tonal botanical pret.",
+      "createdAt": "2026-12-07T16:05:38.315Z",
+      "updatedAt": "2026-12-07T16:05:38.315Z"
+    },
+    {
+      "id": "cat-default-9",
+      "name": "Women's Formal Wear",
+      "slug": "women-s-formal-wear",
+      "gender": "women",
+      "parentId": null,
+      "description": "Paneled silk organza pishwas with handcrafted dabka and zari.",
+      "imageUrl": "/src/assets/images/women_gold_formal_1794846853408.jpg",
+      "displayOrder": 9,
+      "isActive": true,
+      "seoTitle": "Women's Formal Wear | EHSAN COLLECTION",
+      "seoDescription": "Paneled silk organza pishwas with handcrafted dabka and zari.",
+      "createdAt": "2026-12-07T16:05:38.315Z",
+      "updatedAt": "2026-12-07T16:05:38.315Z"
+    },
+    {
+      "id": "cat-default-10",
+      "name": "Women's Luxury Collection",
+      "slug": "women-s-luxury-collection",
+      "gender": "women",
+      "parentId": null,
+      "description": "Handloom chanderi silk couture adorned with antique gold tilla.",
+      "imageUrl": "/src/assets/images/women_emerald_suit_1794846851933.jpg",
+      "displayOrder": 10,
+      "isActive": true,
+      "seoTitle": "Women's Luxury Collection | EHSAN COLLECTION",
+      "seoDescription": "Handloom chanderi silk couture adorned with antique gold tilla.",
+      "createdAt": "2026-12-07T16:05:38.315Z",
+      "updatedAt": "2026-12-07T16:05:38.315Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-men-01",
+      "slug": "royal-emerald-zardozi-sherwani",
+      "sku": "EC-MF-101",
+      "name": "Royal Emerald Silk Prince Coat & Kurta Set",
+      "description": "Tailored in deep emerald raw silk with hand-cast antique brass buttons and fine collar piping, paired with a crisp ivory Egyptian cotton inner kurta and straight-cut trousers.",
+      "gender": "men",
+      "category": "Men's Formal Wear",
+      "price": 38500,
+      "discountPrice": 34500,
+      "images": [
+        "/src/assets/images/men_emerald_coat_1794846850512.jpg",
+        "/src/assets/images/atelier_fabric_banner_1794846854530.jpg"
+      ],
+      "isSampleVisual": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Emerald Green",
+          "hex": "#064E3B"
+        },
+        {
+          "name": "Obsidian",
+          "hex": "#171717"
+        }
+      ],
+      "fabricDetails": "100% Pure Raw Silk Outer · 120-Thread Giza Cotton Inner",
+      "stockQuantity": 18,
+      "lowStockThreshold": 5,
+      "isPublished": true,
+      "isFeatured": true,
+      "isNewArrival": true,
+      "isBestSeller": true,
+      "seasonalTag": "Festive Formal Edit",
+      "createdAt": "2026-10-25T16:42:23.983Z",
+      "updatedAt": "2026-11-16T16:42:23.982Z",
+      "status": "Active",
+      "tags": [],
+      "variants": [],
+      "relatedProductIds": []
+    },
+    {
+      "id": "prod-men-02",
+      "slug": "ivory-giza-egyptian-unstitched-suit",
+      "sku": "EC-MU-204",
+      "name": "Alabaster Giza Cotton Unstitched Suit (4.5m)",
+      "description": "Extra-long-staple Egyptian cotton milled for breathable structure and luminous drape. Packaged in an heirloom presentation box with signature engraved matte gold buttons.",
+      "gender": "men",
+      "category": "Men's Unstitched Suits",
+      "price": 11800,
+      "discountPrice": null,
+      "images": [
+        "/src/assets/images/men_ivory_kurta_1794846849691.jpg",
+        "/src/assets/images/atelier_fabric_banner_1794846854530.jpg"
+      ],
+      "isSampleVisual": true,
+      "sizes": [
+        "Unstitched 4.5m"
+      ],
+      "colors": [
+        {
+          "name": "Warm Ivory",
+          "hex": "#F3EFE6"
+        },
+        {
+          "name": "Pearl Sand",
+          "hex": "#E6DFD1"
+        }
+      ],
+      "fabricDetails": "100% Combed Egyptian Giza Cotton · 4.5 Meters Continuous Cut",
+      "stockQuantity": 42,
+      "lowStockThreshold": 8,
+      "isPublished": true,
+      "isFeatured": true,
+      "isNewArrival": false,
+      "isBestSeller": true,
+      "seasonalTag": "Signature Heritage",
+      "createdAt": "2026-10-27T16:42:23.983Z",
+      "updatedAt": "2026-11-16T16:42:23.982Z",
+      "status": "Active",
+      "tags": [],
+      "variants": [],
+      "relatedProductIds": []
+    },
+    {
+      "id": "prod-men-03",
+      "slug": "obsidian-jacquard-boski-waistcoat",
+      "sku": "EC-MP-309",
+      "name": "Cream Boski & Obsidian Jamawar Waistcoat",
+      "description": "Heritage spun silk boski kameez shalwar layered with an architectural charcoal-gold jamawar waistcoat. Designed for milestone celebrations and evening gatherings.",
+      "gender": "men",
+      "category": "Men's Premium Collection",
+      "price": 29500,
+      "discountPrice": 26900,
+      "images": [
+        "/src/assets/images/men_boski_waistcoat_1794846851748.jpg",
+        "/src/assets/images/atelier_fabric_banner_1794846854530.jpg"
+      ],
+      "isSampleVisual": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Cream & Obsidian",
+          "hex": "#262626"
+        },
+        {
+          "name": "Emerald & Ivory",
+          "hex": "#064E3B"
+        }
+      ],
+      "fabricDetails": "Pure Spun Boski Silk · Woven Gold-Thread Jamawar",
+      "stockQuantity": 12,
+      "lowStockThreshold": 4,
+      "isPublished": true,
+      "isFeatured": true,
+      "isNewArrival": true,
+      "isBestSeller": false,
+      "seasonalTag": "Royal Atelier",
+      "createdAt": "2026-11-02T16:42:23.983Z",
+      "updatedAt": "2026-11-16T16:42:23.982Z",
+      "status": "Active",
+      "tags": [],
+      "variants": [],
+      "relatedProductIds": []
+    },
+    {
+      "id": "prod-men-04",
+      "slug": "charcoal-slub-cotton-stitched-kurta",
+      "sku": "EC-MC-115",
+      "name": "Charcoal Textured Slub Cotton Kurta",
+      "description": "Minimalist everyday tailoring in breathable charcoal slub cotton featuring a concealed placket, side-seam pockets, and tailored cuffs for effortless modern wear.",
+      "gender": "men",
+      "category": "Men's Casual Wear",
+      "price": 7800,
+      "discountPrice": 6900,
+      "images": [
+        "/src/assets/images/men_charcoal_kurta_1794846851424.jpg"
+      ],
+      "isSampleVisual": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Charcoal Black",
+          "hex": "#27272A"
+        },
+        {
+          "name": "Deep Slate",
+          "hex": "#334155"
+        }
+      ],
+      "fabricDetails": "100% Organic Slub Cotton · Pre-Shrunk Matte Finish",
+      "stockQuantity": 28,
+      "lowStockThreshold": 6,
+      "isPublished": true,
+      "isFeatured": false,
+      "isNewArrival": true,
+      "isBestSeller": true,
+      "seasonalTag": "Everyday Luxury",
+      "createdAt": "2026-11-06T16:42:23.983Z",
+      "updatedAt": "2026-11-16T16:42:23.982Z",
+      "status": "Active",
+      "tags": [],
+      "variants": [],
+      "relatedProductIds": []
+    },
+    {
+      "id": "prod-men-05",
+      "slug": "stitched-heritage-ivory-shalwar-kameez",
+      "sku": "EC-MS-140",
+      "name": "Tailored Ivory Stitched Shalwar Kameez",
+      "description": "Ready-to-wear precision tailoring with hand-finished stiffened collar, French seams, and signature emerald-stamped garment bag.",
+      "gender": "men",
+      "category": "Men's Stitched Clothing",
+      "price": 14500,
+      "discountPrice": null,
+      "images": [
+        "/src/assets/images/men_ivory_kurta_1794846849691.jpg"
+      ],
+      "isSampleVisual": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Chalk Ivory",
+          "hex": "#FAF8F5"
+        }
+      ],
+      "fabricDetails": "Double-Mercerized Long-Staple Cotton",
+      "stockQuantity": 4,
+      "lowStockThreshold": 5,
+      "isPublished": true,
+      "isFeatured": false,
+      "isNewArrival": false,
+      "isBestSeller": false,
+      "seasonalTag": "Signature Heritage",
+      "createdAt": "2026-10-29T16:42:23.983Z",
+      "updatedAt": "2026-11-16T16:42:23.982Z",
+      "status": "Active",
+      "tags": [],
+      "variants": [],
+      "relatedProductIds": []
+    },
+    {
+      "id": "prod-women-01",
+      "slug": "emerald-chanderi-tilla-three-piece",
+      "sku": "EC-WL-501",
+      "name": "Noor Emerald Chanderi Tilla Three-Piece",
+      "description": "Signature deep emerald chanderi silk shirt adorned with antique gold tilla and resham botanical motifs, paired with tailored raw silk trousers and a scalloped organza dupatta.",
+      "gender": "women",
+      "category": "Women's Luxury Collection",
+      "price": 26500,
+      "discountPrice": 23900,
+      "images": [
+        "/src/assets/images/women_emerald_suit_1794846851933.jpg",
+        "/src/assets/images/atelier_fabric_banner_1794846854530.jpg"
+      ],
+      "isSampleVisual": true,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Emerald & Gold",
+          "hex": "#064E3B"
+        },
+        {
+          "name": "Champagne Ivory",
+          "hex": "#EADBC8"
+        }
+      ],
+      "fabricDetails": "Handloom Chanderi Silk · Embroidered Tissue Organza Dupatta",
+      "stockQuantity": 15,
+      "lowStockThreshold": 5,
+      "isPublished": true,
+      "isFeatured": true,
+      "isNewArrival": true,
+      "isBestSeller": true,
+      "seasonalTag": "Festive Couture",
+      "createdAt": "2026-10-28T16:42:23.983Z",
+      "updatedAt": "2026-11-16T16:42:23.982Z",
+      "status": "Active",
+      "tags": [],
+      "variants": [],
+      "relatedProductIds": []
+    },
+    {
+      "id": "prod-women-02",
+      "slug": "ivory-sage-swiss-voile-unstitched",
+      "sku": "EC-WU-402",
+      "name": "Sahar Ivory & Sage Swiss Voile Unstitched Suit",
+      "description": "Airy three-piece unstitched ensemble featuring fine Chikankari-inspired floral embroidery on pure Swiss voile lawn with a featherlight embroidered chiffon dupatta.",
+      "gender": "women",
+      "category": "Women's Unstitched Suits",
+      "price": 9800,
+      "discountPrice": 8900,
+      "images": [
+        "/src/assets/images/women_ivory_lawn_1794846852101.jpg",
+        "/src/assets/images/atelier_fabric_banner_1794846854530.jpg"
+      ],
+      "isSampleVisual": true,
+      "sizes": [
+        "Unstitched 3-Piece"
+      ],
+      "colors": [
+        {
+          "name": "Ivory & Sage",
+          "hex": "#C8D3C5"
+        },
+        {
+          "name": "Warm Cream",
+          "hex": "#F5F0E6"
+        }
+      ],
+      "fabricDetails": "100% Swiss Voile Lawn · Pure Crinkle Chiffon Dupatta · Cambric Trouser",
+      "stockQuantity": 36,
+      "lowStockThreshold": 8,
+      "isPublished": true,
+      "isFeatured": true,
+      "isNewArrival": true,
+      "isBestSeller": true,
+      "seasonalTag": "Spring / Summer Edit",
+      "createdAt": "2026-11-04T16:42:23.983Z",
+      "updatedAt": "2026-11-16T16:42:23.982Z",
+      "status": "Active",
+      "tags": [],
+      "variants": [],
+      "relatedProductIds": []
+    },
+    {
+      "id": "prod-women-03",
+      "slug": "champagne-gold-zari-organza-pishwas",
+      "sku": "EC-WF-610",
+      "name": "Zarina Champagne Gold Embellished Pishwas",
+      "description": "Floor-sweeping paneled organza pishwas illuminated with hand-worked dabka, sitara, and antique zari borders, complete with a four-sided scalloped veil.",
+      "gender": "women",
+      "category": "Women's Formal Wear",
+      "price": 46000,
+      "discountPrice": null,
+      "images": [
+        "/src/assets/images/women_gold_formal_1794846853408.jpg",
+        "/src/assets/images/hero_ehsan_luxury_1794846850587.jpg"
+      ],
+      "isSampleVisual": true,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Champagne Gold",
+          "hex": "#D4AF37"
+        }
+      ],
+      "fabricDetails": "Pure Silk Organza · Handcrafted Zardozi & Dabka Work",
+      "stockQuantity": 7,
+      "lowStockThreshold": 3,
+      "isPublished": true,
+      "isFeatured": true,
+      "isNewArrival": false,
+      "isBestSeller": true,
+      "seasonalTag": "Bridal & Formals",
+      "createdAt": "2026-10-31T16:42:23.983Z",
+      "updatedAt": "2026-11-16T16:42:23.982Z",
+      "status": "Active",
+      "tags": [],
+      "variants": [],
+      "relatedProductIds": []
+    },
+    {
+      "id": "prod-women-04",
+      "slug": "forest-velvet-pashmina-winter-ensemble",
+      "sku": "EC-WS-708",
+      "name": "Maharani Forest Velvet & Pashmina Shawl Suit",
+      "description": "Plush micro-velvet kurta accented with gilded neckline embroidery, paired with a finely woven antique gold pashmina-blend shawl for winter soirees.",
+      "gender": "women",
+      "category": "Women's Stitched Suits",
+      "price": 22500,
+      "discountPrice": 19800,
+      "images": [
+        "/src/assets/images/women_velvet_shawl_1794846853718.jpg"
+      ],
+      "isSampleVisual": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Forest Emerald",
+          "hex": "#064E3B"
+        }
+      ],
+      "fabricDetails": "9000 Micro-Velvet · Woven Zari Pashmina Shawl",
+      "stockQuantity": 3,
+      "lowStockThreshold": 5,
+      "isPublished": true,
+      "isFeatured": false,
+      "isNewArrival": true,
+      "isBestSeller": false,
+      "seasonalTag": "Autumn / Winter Edit",
+      "createdAt": "2026-11-09T16:42:23.983Z",
+      "updatedAt": "2026-11-16T16:42:23.982Z",
+      "status": "Active",
+      "tags": [],
+      "variants": [],
+      "relatedProductIds": []
+    },
+    {
+      "id": "prod-women-05",
+      "slug": "sage-everyday-stitched-kurta-set",
+      "sku": "EC-WC-321",
+      "name": "Amina Sage Botanical Pret Two-Piece",
+      "description": "Refined daytime pret set featuring subtle tonal embroidery along the neckline and hem in breathable cambric cotton.",
+      "gender": "women",
+      "category": "Women's Casual Wear",
+      "price": 8500,
+      "discountPrice": null,
+      "images": [
+        "/src/assets/images/women_ivory_lawn_1794846852101.jpg"
+      ],
+      "isSampleVisual": true,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Soft Sage",
+          "hex": "#B7C4B4"
+        }
+      ],
+      "fabricDetails": "100% Pure Combed Cambric",
+      "stockQuantity": 24,
+      "lowStockThreshold": 5,
+      "isPublished": true,
+      "isFeatured": false,
+      "isNewArrival": false,
+      "isBestSeller": false,
+      "seasonalTag": "Everyday Luxury",
+      "createdAt": "2026-11-07T16:42:23.983Z",
+      "updatedAt": "2026-11-16T16:42:23.982Z",
+      "status": "Active",
+      "tags": [],
+      "variants": [],
+      "relatedProductIds": []
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-seed-01",
+      "orderNumber": "EC-2026-1001",
+      "userId": null,
+      "customerName": "Hamza Tariq",
+      "customerPhone": "+923004128910",
+      "customerEmail": "hamza.tariq@example.pk",
+      "city": "Lahore",
+      "deliveryAddress": "House 14-B, Street 6, DHA Phase 5, Lahore",
+      "paymentMethod": "COD",
+      "paymentNote": "",
+      "items": [
+        {
+          "productId": "prod-men-01",
+          "sku": "EC-MF-101",
+          "name": "Royal Emerald Silk Prince Coat & Kurta Set",
+          "image": "/src/assets/images/men_emerald_coat_1794846850512.jpg",
+          "size": "L",
+          "color": "Emerald Green",
+          "price": 34500,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 38500,
+      "discountTotal": 4000,
+      "deliveryCharges": 0,
+      "totalAmount": 34500,
+      "status": "DELIVERED",
+      "createdAt": "2026-11-01T16:42:23.983Z",
+      "updatedAt": "2026-11-04T16:42:23.983Z",
+      "stockDeducted": true,
+      "paymentStatus": "PAID",
+      "internalNotes": [],
+      "statusHistory": []
+    },
+    {
+      "id": "ord-seed-02",
+      "orderNumber": "EC-2026-1002",
+      "userId": null,
+      "customerName": "Ayesha Siddiqui",
+      "customerPhone": "+923218904412",
+      "customerEmail": "ayesha.siddiqui@example.pk",
+      "city": "Karachi",
+      "deliveryAddress": "Apartment 402, Clifton Block 4, Karachi",
+      "paymentMethod": "BANK_TRANSFER",
+      "paymentNote": "HBL Transfer Ref #88412",
+      "items": [
+        {
+          "productId": "prod-women-01",
+          "sku": "EC-WL-501",
+          "name": "Noor Emerald Chanderi Tilla Three-Piece",
+          "image": "/src/assets/images/women_emerald_suit_1794846851933.jpg",
+          "size": "M",
+          "color": "Emerald & Gold",
+          "price": 23900,
+          "quantity": 1
+        },
+        {
+          "productId": "prod-women-02",
+          "sku": "EC-WU-402",
+          "name": "Sahar Ivory & Sage Swiss Voile Unstitched Suit",
+          "image": "/src/assets/images/women_ivory_lawn_1794846852101.jpg",
+          "size": "Unstitched 3-Piece",
+          "color": "Ivory & Sage",
+          "price": 8900,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 36300,
+      "discountTotal": 3500,
+      "deliveryCharges": 0,
+      "totalAmount": 32800,
+      "status": "DELIVERED",
+      "createdAt": "2026-11-07T16:42:23.983Z",
+      "updatedAt": "2026-11-10T16:42:23.983Z",
+      "stockDeducted": true,
+      "paymentStatus": "PAID",
+      "internalNotes": [],
+      "statusHistory": []
+    },
+    {
+      "id": "ord-seed-03",
+      "orderNumber": "EC-2026-1003",
+      "userId": null,
+      "customerName": "Zainab Farooq",
+      "customerPhone": "+923339182204",
+      "customerEmail": "",
+      "city": "Islamabad",
+      "deliveryAddress": "House 22, Street 18, Sector F-7/2, Islamabad",
+      "paymentMethod": "COD",
+      "paymentNote": "",
+      "items": [
+        {
+          "productId": "prod-women-03",
+          "sku": "EC-WF-610",
+          "name": "Zarina Champagne Gold Embellished Pishwas",
+          "image": "/src/assets/images/women_gold_formal_1794846853408.jpg",
+          "size": "S",
+          "color": "Champagne Gold",
+          "price": 46000,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 46000,
+      "discountTotal": 0,
+      "deliveryCharges": 0,
+      "totalAmount": 46000,
+      "status": "SHIPPED",
+      "createdAt": "2026-11-12T16:42:23.983Z",
+      "updatedAt": "2026-11-14T16:42:23.983Z",
+      "stockDeducted": true,
+      "paymentStatus": "UNPAID",
+      "internalNotes": [],
+      "statusHistory": []
+    },
+    {
+      "id": "ord-seed-04",
+      "orderNumber": "EC-2026-1004",
+      "userId": null,
+      "customerName": "Bilal Ahmed Khan",
+      "customerPhone": "+923455519033",
+      "customerEmail": "bilal.khan@example.pk",
+      "city": "Rawalpindi",
+      "deliveryAddress": "Plot 9, Bahria Town Phase 7, Rawalpindi",
+      "paymentMethod": "COD",
+      "paymentNote": "",
+      "items": [
+        {
+          "productId": "prod-men-02",
+          "sku": "EC-MU-204",
+          "name": "Alabaster Giza Cotton Unstitched Suit (4.5m)",
+          "image": "/src/assets/images/men_ivory_kurta_1794846849691.jpg",
+          "size": "Unstitched 4.5m",
+          "color": "Warm Ivory",
+          "price": 11800,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 11800,
+      "discountTotal": 0,
+      "deliveryCharges": 350,
+      "totalAmount": 12150,
+      "status": "PENDING",
+      "createdAt": "2026-11-15T16:42:23.983Z",
+      "updatedAt": "2026-11-15T16:42:23.983Z",
+      "stockDeducted": true,
+      "paymentStatus": "UNPAID",
+      "internalNotes": [],
+      "statusHistory": []
+    }
+  ],
+  "inventoryLogs": [
+    {
+      "id": "inv-seed-1",
+      "productId": "prod-men-01",
+      "sku": "EC-MF-101",
+      "productName": "Royal Emerald Silk Prince Coat & Kurta Set",
+      "type": "STOCK_IN",
+      "quantityDelta": 18,
+      "previousStock": 0,
+      "newStock": 18,
+      "note": "Initial atelier opening inventory",
+      "actorEmail": "atelier@ehsancollection.pk",
+      "createdAt": "2026-10-25T16:42:23.983Z"
+    },
+    {
+      "id": "inv-seed-2",
+      "productId": "prod-men-02",
+      "sku": "EC-MU-204",
+      "productName": "Alabaster Giza Cotton Unstitched Suit (4.5m)",
+      "type": "STOCK_IN",
+      "quantityDelta": 42,
+      "previousStock": 0,
+      "newStock": 42,
+      "note": "Initial atelier opening inventory",
+      "actorEmail": "atelier@ehsancollection.pk",
+      "createdAt": "2026-10-25T16:42:23.983Z"
+    },
+    {
+      "id": "inv-seed-3",
+      "productId": "prod-men-03",
+      "sku": "EC-MP-309",
+      "productName": "Cream Boski & Obsidian Jamawar Waistcoat",
+      "type": "STOCK_IN",
+      "quantityDelta": 12,
+      "previousStock": 0,
+      "newStock": 12,
+      "note": "Initial atelier opening inventory",
+      "actorEmail": "atelier@ehsancollection.pk",
+      "createdAt": "2026-10-25T16:42:23.983Z"
+    },
+    {
+      "id": "inv-seed-4",
+      "productId": "prod-men-04",
+      "sku": "EC-MC-115",
+      "productName": "Charcoal Textured Slub Cotton Kurta",
+      "type": "STOCK_IN",
+      "quantityDelta": 28,
+      "previousStock": 0,
+      "newStock": 28,
+      "note": "Initial atelier opening inventory",
+      "actorEmail": "atelier@ehsancollection.pk",
+      "createdAt": "2026-10-25T16:42:23.983Z"
+    }
+  ],
+  "wishlists": {},
+  "reviews": [
+    {
+      "id": "rev-1",
+      "customerName": "Sanaullah Khan",
+      "city": "Lahore",
+      "rating": 5,
+      "comment": "The Egyptian Giza cotton has a crispness and sheen you rarely find online. Tailoring finish and emerald packaging felt genuinely bespoke.",
+      "productName": "Alabaster Giza Cotton Unstitched Suit",
+      "verifiedPurchase": true,
+      "createdAt": "2026-11-02T16:42:23.983Z",
+      "status": "Approved"
+    },
+    {
+      "id": "rev-2",
+      "customerName": "Mehwish Hayat-Malik",
+      "city": "Islamabad",
+      "rating": 5,
+      "comment": "Wore the Noor Emerald Chanderi Three-Piece to a family walima. The antique gold tilla work is delicate, balanced, and photographed beautifully.",
+      "productName": "Noor Emerald Chanderi Tilla Three-Piece",
+      "verifiedPurchase": true,
+      "createdAt": "2026-11-08T16:42:23.983Z",
+      "status": "Approved"
+    },
+    {
+      "id": "rev-3",
+      "customerName": "Fawad Qureshi",
+      "city": "Karachi",
+      "rating": 5,
+      "comment": "WhatsApp concierge confirmed my chest measurement before dispatch. Received my Prince Coat in Karachi within 48 hours.",
+      "productName": "Royal Emerald Silk Prince Coat & Kurta Set",
+      "verifiedPurchase": true,
+      "createdAt": "2026-11-13T16:42:23.983Z",
+      "status": "Approved"
+    }
+  ],
+  "newsletter": [],
+  "contactMessages": [],
+  "coupons": [],
+  "pages": [
+    {
+      "id": "page-about",
+      "title": "About Us",
+      "slug": "about",
+      "kicker": "About EHSAN COLLECTION",
+      "content": "EHSAN COLLECTION is a men’s and women’s clothing house dedicated to refined Pakistani attire—spanning unstitched cottons, ready-to-wear ensembles, formal sherwanis, and festive couture.",
+      "sections": [
+        {
+          "heading": "Brand Introduction",
+          "body": "EHSAN COLLECTION is a men’s and women’s clothing house dedicated to refined Pakistani attire—spanning unstitched cottons, ready-to-wear ensembles, formal sherwanis, and festive couture."
+        },
+        {
+          "heading": "Our Story",
+          "body": "Built around the founding motto \"Quality, Beauty & Trust,\" EHSAN COLLECTION was established to offer customers dependable fabric quality and thoughtful silhouettes across everyday and occasion wear without compromise."
+        },
+        {
+          "heading": "Our Mission",
+          "body": "Our mission is to deliver thoughtfully crafted men’s and women’s garments with honest fabric descriptions, clear pricing in PKR, and attentive client care from selection to doorstep delivery."
+        },
+        {
+          "heading": "Our Vision",
+          "body": "Our vision is to be a trusted wardrobe destination for discerning households seeking timeless Pakistani elegance, disciplined tailoring, and consistent service."
+        },
+        {
+          "heading": "Commitment to Quality",
+          "body": "Every unstitched meter and stitched piece goes through careful visual and material checks—from thread feel and drape to buttons, embroidery finish, and packaging—before dispatch."
+        },
+        {
+          "heading": "Customer Satisfaction",
+          "body": "We value transparent communication at every step. Through direct WhatsApp assistance and clear order confirmation updates, our team stays accessible before and after your purchase."
+        }
+      ],
+      "status": "Published",
+      "isSystemDefault": true,
+      "seoTitle": "About Us | EHSAN COLLECTION",
+      "seoDescription": "Discover the heritage, craftsmanship, and motto of EHSAN COLLECTION.",
+      "createdAt": "2026-12-07T16:05:38.316Z",
+      "updatedAt": "2026-12-07T16:05:38.316Z"
+    },
+    {
+      "id": "page-contact",
+      "title": "Contact Us",
+      "slug": "contact",
+      "kicker": "Client Concierge",
+      "content": "Connect with our studio for garment inquiries, order tracking, or bespoke sizing guidance.",
+      "sections": [],
+      "status": "Published",
+      "isSystemDefault": true,
+      "seoTitle": "Contact Us | EHSAN COLLECTION",
+      "seoDescription": "Reach EHSAN COLLECTION client concierge via WhatsApp, phone, or email.",
+      "createdAt": "2026-12-07T16:05:38.316Z",
+      "updatedAt": "2026-12-07T16:05:38.316Z"
+    },
+    {
+      "id": "page-faq",
+      "title": "Frequently Asked Questions",
+      "slug": "faq",
+      "kicker": "Customer Service",
+      "content": "Answers regarding ordering, nationwide COD delivery, sizing, and returns.",
+      "sections": [],
+      "status": "Published",
+      "isSystemDefault": true,
+      "seoTitle": "FAQ | EHSAN COLLECTION",
+      "seoDescription": "Frequently asked questions for ordering and delivery at EHSAN COLLECTION.",
+      "createdAt": "2026-12-07T16:05:38.316Z",
+      "updatedAt": "2026-12-07T16:05:38.316Z"
+    },
+    {
+      "id": "page-shipping",
+      "title": "Shipping Policy",
+      "slug": "policy/shipping",
+      "kicker": "Customer Service Policy",
+      "content": "Orders are reviewed and prepared for dispatch according to our active store schedule (configurable in Admin Settings). Once verified, items are packed carefully before handover to the courier.",
+      "sections": [
+        {
+          "heading": "Order Processing",
+          "body": "Orders are reviewed and prepared for dispatch according to our active store schedule (configurable in Admin Settings). Once verified, items are packed carefully before handover to the courier."
+        },
+        {
+          "heading": "Shipping Information",
+          "body": "Shipments are dispatched to the delivery address and phone number provided at checkout. Please ensure your contact number remains reachable for courier coordination."
+        },
+        {
+          "heading": "Delivery Areas",
+          "body": "Delivery coverage includes major cities and towns across Pakistan (editable by the store owner in Admin Settings as service zones expand)."
+        },
+        {
+          "heading": "Estimated Delivery Time",
+          "body": "Standard delivery takes 3–5 business days depending on destination city and courier schedule. Once confirmed, expected dispatch details are shared with the customer."
+        },
+        {
+          "heading": "Tracking Information",
+          "body": "After your order moves to SHIPPED status, tracking or courier reference details can be requested via your Customer Account or directly through our WhatsApp support line using your Order Number."
+        },
+        {
+          "heading": "Delayed Orders",
+          "body": "Unexpected weather, public holidays, or courier route disruptions may occasionally extend transit times. If an order is delayed, please reach out to our support team with your Order Number for an update."
+        }
+      ],
+      "status": "Published",
+      "isSystemDefault": true,
+      "seoTitle": "Shipping Policy | EHSAN COLLECTION",
+      "seoDescription": "Nationwide shipping timelines and charges for EHSAN COLLECTION.",
+      "createdAt": "2026-12-07T16:05:38.316Z",
+      "updatedAt": "2026-12-07T16:05:38.316Z"
+    },
+    {
+      "id": "page-returns",
+      "title": "Return Policy",
+      "slug": "policy/returns",
+      "kicker": "Customer Service Policy",
+      "content": "Items eligible for return or exchange must be unused, unwashed, unworn, and in their original packaging with all tags and unstitched pieces intact within 7 days of delivery.",
+      "sections": [
+        {
+          "heading": "Return Eligibility",
+          "body": "Items eligible for return or exchange must be unused, unwashed, unworn, and in their original packaging with all tags and unstitched pieces intact within 7 days of delivery."
+        },
+        {
+          "heading": "Exchange Conditions",
+          "body": "Size or article exchanges are subject to current stock availability. Please contact support with your Order Number before sending any parcel back."
+        },
+        {
+          "heading": "Damaged Products",
+          "body": "If an order arrives visibly damaged in transit or has a manufacturing defect, please contact our support team promptly with your Order Number and clear photographs of the issue so we can inspect and resolve it."
+        },
+        {
+          "heading": "Incorrect Products",
+          "body": "If you receive an item, size, or color different from what was confirmed in your order, notify us with your Order Number and photos so we can arrange an appropriate correction."
+        },
+        {
+          "heading": "Refund Process",
+          "body": "Approved refunds or store credits are processed after the returned parcel is received and inspected by our team, using the method agreed with the customer."
+        }
+      ],
+      "status": "Published",
+      "isSystemDefault": true,
+      "seoTitle": "Return & Refund Policy | EHSAN COLLECTION",
+      "seoDescription": "Return, refund, and inspection guidelines at EHSAN COLLECTION.",
+      "createdAt": "2026-12-07T16:05:38.316Z",
+      "updatedAt": "2026-12-07T16:05:38.316Z"
+    },
+    {
+      "id": "page-exchange",
+      "title": "Exchange Policy",
+      "slug": "policy/exchange",
+      "kicker": "Customer Service Policy",
+      "content": "Size or article exchanges are subject to current stock availability. Please contact support with your Order Number before sending any parcel back.",
+      "sections": [
+        {
+          "heading": "Exchange Conditions",
+          "body": "Size or article exchanges are subject to current stock availability. Please contact support with your Order Number before sending any parcel back."
+        },
+        {
+          "heading": "Return Request Process",
+          "body": "To initiate a return or exchange request, contact our customer support via WhatsApp or email with your Order Number, full name, and reason for request. Wait for confirmation instructions before dispatching the parcel."
+        },
+        {
+          "heading": "Non-Returnable Items",
+          "body": "Items that have been washed, altered, custom-tailored to specific measurements, stained, or returned without original packaging are not eligible for return or exchange."
+        }
+      ],
+      "status": "Published",
+      "isSystemDefault": true,
+      "seoTitle": "Exchange Policy | EHSAN COLLECTION",
+      "seoDescription": "Size and article exchange conditions at EHSAN COLLECTION.",
+      "createdAt": "2026-12-07T16:05:38.316Z",
+      "updatedAt": "2026-12-07T16:05:38.316Z"
+    },
+    {
+      "id": "page-privacy",
+      "title": "Privacy Policy",
+      "slug": "policy/privacy",
+      "kicker": "Legal & Privacy",
+      "content": "When you browse, create an account, submit a contact inquiry, or place an order on EHSAN COLLECTION, we collect only the information needed to operate the store and fulfill your request.",
+      "sections": [
+        {
+          "heading": "Customer Information Collection",
+          "body": "When you browse, create an account, submit a contact inquiry, or place an order on EHSAN COLLECTION, we collect only the information needed to operate the store and fulfill your request."
+        },
+        {
+          "heading": "Data Usage",
+          "body": "Collected information is used strictly for order fulfillment, customer support, inventory management, and—only if you opt in—sending newsletter updates."
+        },
+        {
+          "heading": "Data Protection",
+          "body": "Account passwords are stored using salted scrypt cryptographic hashing, and authenticated sessions use signed tokens. Administrative endpoints enforce server-side role verification."
+        },
+        {
+          "heading": "Customer Privacy Rights",
+          "body": "You may update your profile and saved addresses anytime from your Customer Account, or contact us to request corrections or removal of your contact details from our records."
+        }
+      ],
+      "status": "Published",
+      "isSystemDefault": true,
+      "seoTitle": "Privacy Policy | EHSAN COLLECTION",
+      "seoDescription": "How EHSAN COLLECTION collects, protects, and uses customer data.",
+      "createdAt": "2026-12-07T16:05:38.316Z",
+      "updatedAt": "2026-12-07T16:05:38.316Z"
+    },
+    {
+      "id": "page-terms",
+      "title": "Terms & Conditions",
+      "slug": "policy/terms",
+      "kicker": "Legal & Store Terms",
+      "content": "By accessing and placing orders on the EHSAN COLLECTION website, you agree to use the platform lawfully and provide accurate, truthful details.",
+      "sections": [
+        {
+          "heading": "Website Usage",
+          "body": "By accessing and placing orders on the EHSAN COLLECTION website, you agree to use the platform lawfully and provide accurate, truthful details."
+        },
+        {
+          "heading": "Pricing & Orders",
+          "body": "Submitting the checkout form creates an order record with a unique Order Number. Orders remain subject to stock verification and confirmation by our team."
+        },
+        {
+          "heading": "Cash on Delivery",
+          "body": "For Cash on Delivery orders, payment is collected in cash at the time of parcel delivery. Customers are requested to keep the exact payable amount ready upon courier arrival."
+        },
+        {
+          "heading": "Cancellations",
+          "body": "Order cancellation requests may be submitted by contacting customer support before the order has been dispatched. Cancelled orders restore reserved stock back into inventory."
+        }
+      ],
+      "status": "Published",
+      "isSystemDefault": true,
+      "seoTitle": "Terms & Conditions | EHSAN COLLECTION",
+      "seoDescription": "Store terms and ordering conditions for EHSAN COLLECTION.",
+      "createdAt": "2026-12-07T16:05:38.316Z",
+      "updatedAt": "2026-12-07T16:05:38.316Z"
+    }
+  ],
+  "mediaLibrary": [
+    {
+      "id": "med-f4b92e69",
+      "filename": "ec-1796919556038-7121c425.png",
+      "url": "/uploads/ec-1796919556038-7121c425.png",
+      "mimeType": "image/png",
+      "category": "banner",
+      "sizeBytes": 2625214,
+      "alt": "Pakistani luxury fashion couple in cream sherwani and deep burgundy embroidered lehenga inside a Mughal heritage palace",
+      "createdAt": "2026-12-10T16:19:16.041Z"
+    },
+    {
+      "id": "med-c06a70e4",
+      "filename": "hero_palace_couple_1795364815886.jpg",
+      "url": "/src/assets/images/hero_palace_couple_1795364815886.jpg",
+      "mimeType": "image/jpeg",
+      "category": "banner",
+      "sizeBytes": 0,
+      "alt": "Palace Campaign Hero",
+      "createdAt": "2026-12-07T16:05:38.316Z"
+    },
+    {
+      "id": "med-cafee138",
+      "filename": "hero_ehsan_luxury_1794846850587.jpg",
+      "url": "/src/assets/images/hero_ehsan_luxury_1794846850587.jpg",
+      "mimeType": "image/jpeg",
+      "category": "banner",
+      "sizeBytes": 0,
+      "alt": "Discover Elegance. Experience Quality.",
+      "createdAt": "2026-12-07T16:05:38.316Z"
+    },
+    {
+      "id": "med-3867b674",
+      "filename": "atelier_fabric_banner_1794846854530.jpg",
+      "url": "/src/assets/images/atelier_fabric_banner_1794846854530.jpg",
+      "mimeType": "image/jpeg",
+      "category": "banner",
+      "sizeBytes": 0,
+      "alt": "The Atelier Craftsmanship Edit",
+      "createdAt": "2026-12-07T16:05:38.316Z"
+    },
+    {
+      "id": "med-8d71c929",
+      "filename": "women_gold_formal_1794846853408.jpg",
+      "url": "/src/assets/images/women_gold_formal_1794846853408.jpg",
+      "mimeType": "image/jpeg",
+      "category": "banner",
+      "sizeBytes": 0,
+      "alt": "EHSAN COLLECTION Women's Luxury Couture Showcase",
+      "createdAt": "2026-12-07T16:05:38.316Z"
+    },
+    {
+      "id": "med-1da50475",
+      "filename": "men_emerald_coat_1794846850512.jpg",
+      "url": "/src/assets/images/men_emerald_coat_1794846850512.jpg",
+      "mimeType": "image/jpeg",
+      "category": "banner",
+      "sizeBytes": 0,
+      "alt": "EHSAN COLLECTION Men's Festive Wear & Prince Coats",
+      "createdAt": "2026-12-07T16:05:38.316Z"
+    },
+    {
+      "id": "med-89d399b5",
+      "filename": "men_ivory_kurta_1794846849691.jpg",
+      "url": "/src/assets/images/men_ivory_kurta_1794846849691.jpg",
+      "mimeType": "image/jpeg",
+      "category": "product",
+      "sizeBytes": 0,
+      "alt": "Alabaster Giza Cotton Unstitched Suit (4.5m)",
+      "createdAt": "2026-12-07T16:05:38.316Z"
+    },
+    {
+      "id": "med-6d84851a",
+      "filename": "men_boski_waistcoat_1794846851748.jpg",
+      "url": "/src/assets/images/men_boski_waistcoat_1794846851748.jpg",
+      "mimeType": "image/jpeg",
+      "category": "product",
+      "sizeBytes": 0,
+      "alt": "Cream Boski & Obsidian Jamawar Waistcoat",
+      "createdAt": "2026-12-07T16:05:38.316Z"
+    },
+    {
+      "id": "med-59b7f3a8",
+      "filename": "men_charcoal_kurta_1794846851424.jpg",
+      "url": "/src/assets/images/men_charcoal_kurta_1794846851424.jpg",
+      "mimeType": "image/jpeg",
+      "category": "product",
+      "sizeBytes": 0,
+      "alt": "Charcoal Textured Slub Cotton Kurta",
+      "createdAt": "2026-12-07T16:05:38.316Z"
+    },
+    {
+      "id": "med-f1d7a9d1",
+      "filename": "women_emerald_suit_1794846851933.jpg",
+      "url": "/src/assets/images/women_emerald_suit_1794846851933.jpg",
+      "mimeType": "image/jpeg",
+      "category": "product",
+      "sizeBytes": 0,
+      "alt": "Noor Emerald Chanderi Tilla Three-Piece",
+      "createdAt": "2026-12-07T16:05:38.316Z"
+    },
+    {
+      "id": "med-53452ee8",
+      "filename": "women_ivory_lawn_1794846852101.jpg",
+      "url": "/src/assets/images/women_ivory_lawn_1794846852101.jpg",
+      "mimeType": "image/jpeg",
+      "category": "product",
+      "sizeBytes": 0,
+      "alt": "Sahar Ivory & Sage Swiss Voile Unstitched Suit",
+      "createdAt": "2026-12-07T16:05:38.316Z"
+    },
+    {
+      "id": "med-78e1fca7",
+      "filename": "women_velvet_shawl_1794846853718.jpg",
+      "url": "/src/assets/images/women_velvet_shawl_1794846853718.jpg",
+      "mimeType": "image/jpeg",
+      "category": "product",
+      "sizeBytes": 0,
+      "alt": "Maharani Forest Velvet & Pashmina Shawl Suit",
+      "createdAt": "2026-12-07T16:05:38.316Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "ntf-0f3b8d1e",
+      "read": false,
+      "createdAt": "2026-12-09T15:03:37.319Z",
+      "type": "security",
+      "title": "Owner Login Temporarily Locked",
+      "message": "Access Code entry locked for 15 minutes after 5 consecutive failed attempts.",
+      "linkTab": "security"
+    },
+    {
+      "id": "ntf-6e4fc06d",
+      "read": false,
+      "createdAt": "2026-12-09T15:03:26.166Z",
+      "type": "security",
+      "title": "Owner Login Temporarily Locked",
+      "message": "Access Code entry locked for 15 minutes after 5 consecutive failed attempts.",
+      "linkTab": "security"
+    },
+    {
+      "id": "ntf-c598d46b",
+      "read": false,
+      "createdAt": "2026-12-09T15:03:21.486Z",
+      "type": "security",
+      "title": "Owner Login Temporarily Locked",
+      "message": "Access Code entry locked for 15 minutes after 5 consecutive failed attempts.",
+      "linkTab": "security"
+    },
+    {
+      "id": "ntf-70101ece",
+      "read": false,
+      "createdAt": "2026-12-09T15:03:12.877Z",
+      "type": "security",
+      "title": "Owner Login Temporarily Locked",
+      "message": "Access Code entry locked for 15 minutes after 5 consecutive failed attempts.",
+      "linkTab": "security"
+    },
+    {
+      "id": "ntf-19c2f4e5",
+      "read": false,
+      "createdAt": "2026-12-09T15:03:11.145Z",
+      "type": "security",
+      "title": "Owner Login Temporarily Locked",
+      "message": "Access Code entry locked for 15 minutes after 5 consecutive failed attempts.",
+      "linkTab": "security"
+    },
+    {
+      "id": "ntf-e9b91f40",
+      "read": false,
+      "createdAt": "2026-12-07T16:05:47.414Z",
+      "type": "security",
+      "title": "Owner Vault Initialized",
+      "message": "Store Owner security profile initialized for ainouman236@gmail.com.",
+      "linkTab": "security"
+    }
+  ],
+  "activityLogs": [
+    {
+      "id": "act-3b254779",
+      "createdAt": "2026-12-11T08:04:36.273Z",
+      "actorEmail": "ainouman236@gmail.com",
+      "actorRole": "Super Admin",
+      "action": "OWNER_LOGIN",
+      "module": "security",
+      "recordId": "own-f014aacc",
+      "summary": "Store Owner authenticated via Access Code",
+      "result": "SUCCESS"
+    },
+    {
+      "id": "act-2f77e057",
+      "createdAt": "2026-12-11T08:01:54.632Z",
+      "actorEmail": "ainouman236@gmail.com",
+      "actorRole": "Super Admin",
+      "action": "OWNER_LOGIN",
+      "module": "security",
+      "recordId": "own-f014aacc",
+      "summary": "Store Owner authenticated via Access Code",
+      "result": "SUCCESS"
+    },
+    {
+      "id": "act-a4df47e0",
+      "createdAt": "2026-12-11T01:35:01.265Z",
+      "actorEmail": "ainouman236@gmail.com",
+      "actorRole": "Super Admin",
+      "action": "OWNER_LOGIN",
+      "module": "security",
+      "recordId": "own-f014aacc",
+      "summary": "Store Owner authenticated via Access Code",
+      "result": "SUCCESS"
+    },
+    {
+      "id": "act-27630feb",
+      "createdAt": "2026-12-10T16:26:10.448Z",
+      "actorEmail": "ainouman236@gmail.com",
+      "actorRole": "Super Admin",
+      "action": "OWNER_LOGIN",
+      "module": "security",
+      "recordId": "own-f014aacc",
+      "summary": "Store Owner authenticated via Access Code",
+      "result": "SUCCESS"
+    },
+    {
+      "id": "act-687d8b4c",
+      "createdAt": "2026-12-10T16:26:10.394Z",
+      "actorEmail": "ainouman236@gmail.com",
+      "actorRole": "Super Admin",
+      "action": "UPDATE_ROLE_PERMISSIONS",
+      "module": "users",
+      "recordId": "Store Manager",
+      "summary": "Updated permission template for role \"Store Manager\"",
+      "result": "SUCCESS"
+    },
+    {
+      "id": "act-72789a98",
+      "createdAt": "2026-12-10T16:26:10.383Z",
+      "actorEmail": "ainouman236@gmail.com",
+      "actorRole": "Super Admin",
+      "action": "UPDATE_STORE_SETTINGS",
+      "module": "settings",
+      "summary": "Saved Store Settings configuration",
+      "result": "SUCCESS"
+    },
+    {
+      "id": "act-d1a9c83f",
+      "createdAt": "2026-12-10T16:26:10.372Z",
+      "actorEmail": "ainouman236@gmail.com",
+      "actorRole": "Super Admin",
+      "action": "DELETE_COLLECTION",
+      "module": "collections",
+      "recordId": "col-e2eb8fec",
+      "summary": "Permanently deleted collection \"Test Couture Edit\"",
+      "result": "SUCCESS"
+    },
+    {
+      "id": "act-3eb2f208",
+      "createdAt": "2026-12-10T16:26:10.363Z",
+      "actorEmail": "ainouman236@gmail.com",
+      "actorRole": "Super Admin",
+      "action": "CREATE_COLLECTION",
+      "module": "collections",
+      "recordId": "col-e2eb8fec",
+      "summary": "Created collection \"Test Couture Edit\" (/collection/test-couture-edit)",
+      "result": "SUCCESS"
+    },
+    {
+      "id": "act-dcbcc484",
+      "createdAt": "2026-12-10T16:26:10.348Z",
+      "actorEmail": "ainouman236@gmail.com",
+      "actorRole": "Super Admin",
+      "action": "UPDATE_STORE_SETTINGS",
+      "module": "settings",
+      "summary": "Saved Store Settings configuration",
+      "result": "SUCCESS"
+    },
+    {
+      "id": "act-062ce645",
+      "createdAt": "2026-12-10T16:26:10.079Z",
+      "actorEmail": "ainouman236@gmail.com",
+      "actorRole": "Super Admin",
+      "action": "OWNER_LOGIN",
+      "module": "security",
+      "recordId": "own-f014aacc",
+      "summary": "Store Owner authenticated via Access Code",
+      "result": "SUCCESS"
+    },
+    {
+      "id": "act-4cf4b974",
+      "createdAt": "2026-12-10T16:19:23.513Z",
+      "actorEmail": "ainouman236@gmail.com",
+      "actorRole": "Super Admin",
+      "action": "UPDATE_STORE_SETTINGS",
+      "module": "settings",
+      "summary": "Saved Store Settings configuration",
+      "result": "SUCCESS"
+    },
+    {
+      "id": "act-12192a91",
+      "createdAt": "2026-12-10T16:19:16.041Z",
+      "actorEmail": "ainouman236@gmail.com",
+      "actorRole": "Super Admin",
+      "action": "UPLOAD_MEDIA",
+      "module": "media",
+      "recordId": "med-f4b92e69",
+      "summary": "Uploaded media file ec-1796919556038-7121c425.png",
+      "result": "SUCCESS"
+    },
+    {
+      "id": "act-87bf3725",
+      "createdAt": "2026-12-10T16:16:58.426Z",
+      "actorEmail": "ainouman236@gmail.com",
+      "actorRole": "Super Admin",
+      "action": "OWNER_LOGIN",
+      "module": "security",
+      "recordId": "own-f014aacc",
+      "summary": "Store Owner authenticated via Access Code",
+      "result": "SUCCESS"
+    },
+    {
+      "id": "act-900286e7",
+      "createdAt": "2026-12-10T13:16:50.918Z",
+      "actorEmail": "ainouman236@gmail.com",
+      "actorRole": "Super Admin",
+      "action": "OWNER_LOGOUT",
+      "module": "security",
+      "recordId": "own-f014aacc",
+      "summary": "Store Owner signed out and ended active session",
+      "result": "SUCCESS"
+    },
+    {
+      "id": "act-e8cea96e",
+      "createdAt": "2026-12-10T13:16:50.877Z",
+      "actorEmail": "ainouman236@gmail.com",
+      "actorRole": "Super Admin",
+      "action": "OWNER_LOGIN",
+      "module": "security",
+      "recordId": "own-f014aacc",
+      "summary": "Store Owner authenticated via Access Code",
+      "result": "SUCCESS"
+    },
+    {
+      "id": "act-a52b4e94",
+      "createdAt": "2026-12-10T13:11:21.206Z",
+      "actorEmail": "ainouman236@gmail.com",
+      "actorRole": "Super Admin",
+      "action": "OWNER_LOGIN",
+      "module": "security",
+      "recordId": "own-f014aacc",
+      "summary": "Store Owner authenticated via Access Code",
+      "result": "SUCCESS"
+    },
+    {
+      "id": "act-1b31aae8",
+      "createdAt": "2026-12-08T16:55:05.580Z",
+      "actorEmail": "ainouman236@gmail.com",
+      "actorRole": "Super Admin",
+      "action": "OWNER_LOGOUT",
+      "module": "security",
+      "recordId": "own-f014aacc",
+      "summary": "Store Owner signed out and ended active session",
+      "result": "SUCCESS"
+    },
+    {
+      "id": "act-46bae73d",
+      "createdAt": "2026-12-08T16:55:05.545Z",
+      "actorEmail": "ainouman236@gmail.com",
+      "actorRole": "Super Admin",
+      "action": "OWNER_LOGIN",
+      "module": "security",
+      "recordId": "own-f014aacc",
+      "summary": "Store Owner authenticated via Access Code",
+      "result": "SUCCESS"
+    },
+    {
+      "id": "act-ac550d82",
+      "createdAt": "2026-12-07T16:07:12.077Z",
+      "actorEmail": "ainouman236@gmail.com",
+      "actorRole": "Super Admin",
+      "action": "OWNER_LOGOUT",
+      "module": "security",
+      "recordId": "own-f014aacc",
+      "summary": "Store Owner signed out and ended active session",
+      "result": "SUCCESS"
+    },
+    {
+      "id": "act-5d2e3467",
+      "createdAt": "2026-12-07T16:06:08.620Z",
+      "actorEmail": "ainouman236@gmail.com",
+      "actorRole": "Super Admin",
+      "action": "OWNER_LOGIN",
+      "module": "security",
+      "recordId": "own-f014aacc",
+      "summary": "Store Owner authenticated via Access Code",
+      "result": "SUCCESS"
+    },
+    {
+      "id": "act-febaaf4a",
+      "createdAt": "2026-12-07T16:05:47.413Z",
+      "actorEmail": "ainouman236@gmail.com",
+      "actorRole": "Super Admin",
+      "action": "INITIAL_OWNER_SETUP",
+      "module": "security",
+      "recordId": "own-f014aacc",
+      "summary": "Initialized Single Store Owner vault for Nouman Khan (ainouman236@gmail.com)",
+      "result": "SUCCESS"
+    }
+  ],
+  "loginHistory": [
+    {
+      "id": "lgn-689f6268",
+      "email": "ainouman236@gmail.com",
+      "role": "Super Admin",
+      "status": "SUCCESS",
+      "ip": "127.0.0.1",
+      "userAgent": "node",
+      "createdAt": "2026-12-11T08:04:36.272Z"
+    },
+    {
+      "id": "lgn-9b858ecd",
+      "email": "ainouman236@gmail.com",
+      "role": "Super Admin",
+      "status": "SUCCESS",
+      "ip": "127.0.0.1",
+      "userAgent": "curl/7.88.1",
+      "createdAt": "2026-12-11T08:01:54.631Z"
+    },
+    {
+      "id": "lgn-6edff6ee",
+      "email": "ainouman236@gmail.com",
+      "role": "Super Admin",
+      "status": "SUCCESS",
+      "ip": "127.0.0.1",
+      "userAgent": "node",
+      "createdAt": "2026-12-11T01:35:01.264Z"
+    },
+    {
+      "id": "lgn-5aabe412",
+      "email": "ainouman236@gmail.com",
+      "role": "Super Admin",
+      "status": "SUCCESS",
+      "ip": "127.0.0.1",
+      "userAgent": "node",
+      "createdAt": "2026-12-10T16:26:10.448Z"
+    },
+    {
+      "id": "lgn-d7cdd99b",
+      "email": "ainouman236@gmail.com",
+      "role": "Super Admin",
+      "status": "SUCCESS",
+      "ip": "127.0.0.1",
+      "userAgent": "node",
+      "createdAt": "2026-12-10T16:26:10.079Z"
+    },
+    {
+      "id": "lgn-0d6c023f",
+      "email": "ainouman236@gmail.com",
+      "role": "Super Admin",
+      "status": "FAILED",
+      "ip": "127.0.0.1",
+      "userAgent": "node",
+      "reason": "Invalid Owner Access Code",
+      "createdAt": "2026-12-10T16:26:09.993Z"
+    },
+    {
+      "id": "lgn-7110a288",
+      "email": "ainouman236@gmail.com",
+      "role": "Super Admin",
+      "status": "SUCCESS",
+      "ip": "169.254.169.126",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "createdAt": "2026-12-10T16:16:58.425Z"
+    },
+    {
+      "id": "lgn-634c65cb",
+      "email": "ainouman236@gmail.com",
+      "role": "Super Admin",
+      "status": "SUCCESS",
+      "ip": "127.0.0.1",
+      "userAgent": "node",
+      "createdAt": "2026-12-10T13:16:50.876Z"
+    },
+    {
+      "id": "lgn-32d68ffa",
+      "email": "ainouman236@gmail.com",
+      "role": "Super Admin",
+      "status": "SUCCESS",
+      "ip": "127.0.0.1",
+      "userAgent": "curl/7.88.1",
+      "createdAt": "2026-12-10T13:11:21.205Z"
+    },
+    {
+      "id": "lgn-1bc35c8a",
+      "email": "ainouman236@gmail.com",
+      "role": "Super Admin",
+      "status": "SUCCESS",
+      "ip": "127.0.0.1",
+      "userAgent": "node",
+      "createdAt": "2026-12-08T16:55:05.544Z"
+    },
+    {
+      "id": "lgn-a8b42951",
+      "email": "ainouman236@gmail.com",
+      "role": "Super Admin",
+      "status": "SUCCESS",
+      "ip": "169.254.169.126",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "createdAt": "2026-12-07T16:06:08.620Z"
+    }
+  ],
+  "backups": [],
+  "settings": {
+    "storeName": "EHSAN COLLECTION",
+    "slogan": "Quality, Beauty & Trust.",
+    "storeDescription": "A contemporary Pakistani luxury fashion house crafting heritage men’s suiting, bridal couture, and refined everyday ensembles.",
+    "whatsappNumber": "+923331596574",
+    "contactEmail": "concierge@ehsancollection.pk",
+    "contactPhone": "+92 333 1596574",
+    "storeAddress": "Flagship Atelier: 42-C MM Alam Road, Gulberg III, Lahore, Pakistan",
+    "currency": "PKR",
+    "deliveryCharges": 350,
+    "freeDeliveryThreshold": 7500,
+    "manualPaymentOptions": [],
+    "socialLinks": {
+      "facebook": "https://facebook.com",
+      "instagram": "https://instagram.com",
+      "tiktok": "https://tiktok.com",
+      "youtube": "https://youtube.com"
+    },
+    "heroBanner": {
+      "title": "Discover Elegance. Experience Quality.",
+      "subtitle": "Handcrafted Pakistani men’s suiting, heritage unstitched cottons, and luminous women’s couture—tailored with integrity.",
+      "ctaPrimary": "SHOP MEN",
+      "ctaSecondary": "SHOP WOMEN",
+      "imageUrl": "/src/assets/images/hero_ehsan_luxury_1794846850587.jpg"
+    },
+    "promoBanner": {
+      "announcementText": "Complimentary Nationwide Delivery · Orders Above PKR 15,000",
+      "title": "The Atelier Craftsmanship Edit",
+      "subtitle": "Every meter of Giza cotton, raw silk, and organza is milled and inspected in-house before reaching your wardrobe.",
+      "imageUrl": "/src/assets/images/atelier_fabric_banner_1794846854530.jpg"
+    },
+    "footerContent": {
+      "logoUrl": "",
+      "brandBlurb": "A luxury Pakistani men’s and women’s clothing house guided by Quality, Beauty & Trust.",
+      "serviceHours": "Client Concierge available Monday to Saturday, 10:00 AM – 8:00 PM PKT.",
+      "copyrightText": "© EHSAN COLLECTION. Quality, Beauty & Trust. All rights reserved.",
+      "showNewsletter": true,
+      "newsletterHeading": "Get the latest updates",
+      "newsletterSubtitle": "Subscribe for private collection previews and seasonal releases.",
+      "footerDesign": "editorial",
+      "infoLinks": [
+        {
+          "id": "f-info-1",
+          "label": "About Us",
+          "to": "/about",
+          "enabled": true
+        },
+        {
+          "id": "f-info-2",
+          "label": "Shipping Policy",
+          "to": "/policy/shipping",
+          "enabled": true
+        },
+        {
+          "id": "f-info-3",
+          "label": "Return & Refund Policy",
+          "to": "/policy/returns",
+          "enabled": true
+        },
+        {
+          "id": "f-info-4",
+          "label": "Exchange Policy",
+          "to": "/policy/exchange",
+          "enabled": true
+        },
+        {
+          "id": "f-info-5",
+          "label": "Privacy Policy",
+          "to": "/policy/privacy",
+          "enabled": true
+        },
+        {
+          "id": "f-info-6",
+          "label": "Terms & Conditions",
+          "to": "/policy/terms",
+          "enabled": true
+        }
+      ],
+      "quickLinks": [
+        {
+          "id": "f-quick-1",
+          "label": "Men's Collection",
+          "to": "/men",
+          "enabled": true
+        },
+        {
+          "id": "f-quick-2",
+          "label": "Women's Collection",
+          "to": "/women",
+          "enabled": true
+        },
+        {
+          "id": "f-quick-3",
+          "label": "Track Your Order",
+          "to": "/track-order",
+          "enabled": true
+        },
+        {
+          "id": "f-quick-4",
+          "label": "FAQ",
+          "to": "/faq",
+          "enabled": true
+        },
+        {
+          "id": "f-quick-5",
+          "label": "Contact Us",
+          "to": "/contact",
+          "enabled": true
+        },
+        {
+          "id": "f-quick-6",
+          "label": "Client Account",
+          "to": "/account",
+          "enabled": true
+        }
+      ]
+    },
+    "aboutContent": {
+      "heading": "Quality, Beauty & Trust.",
+      "brandIntroduction": "EHSAN COLLECTION is a men’s and women’s clothing house dedicated to refined Pakistani attire—spanning unstitched cottons, ready-to-wear ensembles, formal sherwanis, and festive couture.",
+      "ourStory": "Built around the founding motto \"Quality, Beauty & Trust,\" EHSAN COLLECTION was established to offer customers dependable fabric quality and thoughtful silhouettes across everyday and occasion wear without compromise.",
+      "ourMission": "Our mission is to deliver thoughtfully crafted men’s and women’s garments with honest fabric descriptions, clear pricing in PKR, and attentive client care from selection to doorstep delivery.",
+      "ourVision": "Our vision is to be a trusted wardrobe destination for discerning households seeking timeless Pakistani elegance, disciplined tailoring, and consistent service.",
+      "commitmentToQuality": "Every unstitched meter and stitched piece goes through careful visual and material checks—from thread feel and drape to buttons, embroidery finish, and packaging—before dispatch.",
+      "customerSatisfaction": "We value transparent communication at every step. Through direct WhatsApp assistance and clear order confirmation updates, our team stays accessible before and after your purchase.",
+      "brandImages": [
+        "/src/assets/images/men_emerald_coat_1794846850512.jpg",
+        "/src/assets/images/women_emerald_suit_1794846851933.jpg"
+      ]
+    },
+    "shippingPolicy": {
+      "orderProcessing": "Orders are reviewed and prepared for dispatch according to our active store schedule (configurable in Admin Settings). Once verified, items are packed carefully before handover to the courier.",
+      "shippingInformation": "Shipments are dispatched to the delivery address and phone number provided at checkout. Please ensure your contact number remains reachable for courier coordination.",
+      "deliveryAreas": "Delivery coverage includes major cities and towns across Pakistan (editable by the store owner in Admin Settings as service zones expand).",
+      "estimatedDeliveryTime": "[Editable in Admin Settings] Standard delivery timeframes vary by destination city and courier schedule. Once confirmed, expected dispatch details are shared with the customer.",
+      "trackingInformation": "After your order moves to SHIPPED status, tracking or courier reference details can be requested via your Customer Account or directly through our WhatsApp support line using your Order Number.",
+      "delayedOrders": "Unexpected weather, public holidays, or courier route disruptions may occasionally extend transit times. If an order is delayed, please reach out to our support team with your Order Number for an update.",
+      "contactSupport": "For any shipping question, address correction prior to dispatch, or parcel inquiry, contact our support team via phone, email, or WhatsApp."
+    },
+    "returnPolicy": {
+      "returnEligibility": "[Editable in Admin Settings] Items eligible for return or exchange must be unused, unwashed, unworn, and in their original packaging with all tags and unstitched pieces intact.",
+      "exchangeConditions": "[Editable in Admin Settings] Size or article exchanges are subject to current stock availability. Please contact support with your Order Number before sending any parcel back.",
+      "damagedProducts": "If an order arrives visibly damaged in transit or has a manufacturing defect, please contact our support team promptly with your Order Number and clear photographs of the issue so we can inspect and resolve it.",
+      "incorrectProducts": "If you receive an item, size, or color different from what was confirmed in your order, notify us with your Order Number and photos so we can arrange an appropriate correction.",
+      "returnRequestProcess": "To initiate a return or exchange request, contact our customer support via WhatsApp or email with your Order Number, full name, and reason for request. Wait for confirmation instructions before dispatching the parcel.",
+      "refundProcess": "[Editable in Admin Settings] Approved refunds or store credits are processed after the returned parcel is received and inspected by our team, using the method agreed with the customer.",
+      "nonReturnableItems": "Items that have been washed, altered, custom-tailored to specific measurements, stained, or returned without original packaging are not eligible for return or exchange.",
+      "customerSupport": "Our support team is available during store hours to walk you through return eligibility and exchange options."
+    },
+    "privacyPolicy": {
+      "informationCollection": "When you browse, create an account, submit a contact inquiry, or place an order on EHSAN COLLECTION, we collect only the information needed to operate the store and fulfill your request.",
+      "nameAndPhone": "Your full name and phone number are collected at checkout or account registration so we can confirm orders, coordinate delivery with couriers, and respond to inquiries.",
+      "deliveryAddress": "Your city and complete street delivery address are collected solely to ship your parcels accurately and may be saved in your account address book if you choose to store them.",
+      "orderInformation": "We store order items, quantities, selected sizes/colors, payment method, optional payment reference notes, and order status history to process and track purchases.",
+      "dataUsage": "Collected information is used strictly for order fulfillment, customer support, inventory management, and—only if you opt in—sending newsletter updates.",
+      "dataProtection": "Account passwords are stored using salted scrypt cryptographic hashing, and authenticated sessions use signed tokens. Administrative endpoints enforce server-side role verification. Please note that no internet transmission can be guaranteed completely risk-free.",
+      "thirdPartyServices": "When you choose to initiate a WhatsApp chat or open an external map/social link, you interact directly with those external platforms under their respective privacy terms.",
+      "cookies": "We use browser storage (such as localStorage for preserving your shopping bag and sessionStorage for active login tokens) so your cart and session persist cleanly while navigating the store.",
+      "customerRights": "You may update your profile and saved addresses anytime from your Customer Account, or contact us to request corrections or removal of your contact details from our records.",
+      "contactInformation": "For any privacy-related question or data request, please reach out using the store email, phone, or WhatsApp details listed on our Contact page."
+    },
+    "termsPolicy": {
+      "websiteUsage": "By accessing and placing orders on the EHSAN COLLECTION website, you agree to use the platform lawfully and provide accurate, truthful details.",
+      "productInformation": "We strive to present accurate fabric descriptions, colors, and measurements. Minor visual variations may occur due to studio lighting or individual screen calibration.",
+      "pricing": "All prices are displayed in the store currency (PKR) alongside any active product discounts and applicable delivery charges prior to checkout confirmation.",
+      "orders": "Submitting the checkout form creates an order record with a unique Order Number. Orders remain subject to stock verification and confirmation by our team.",
+      "payments": "Supported payment methods include Cash on Delivery (COD) and any manual bank transfer or mobile wallet options enabled by the store administrator at checkout.",
+      "cashOnDelivery": "For Cash on Delivery orders, payment is collected in cash at the time of parcel delivery. Customers are requested to keep the exact payable amount ready upon courier arrival.",
+      "cancellations": "Order cancellation requests may be submitted by contacting customer support before the order has been dispatched. Cancelled orders restore reserved stock back into inventory.",
+      "productAvailability": "All items are subject to live inventory availability. Our checkout validates available quantities so items cannot be ordered beyond current stock.",
+      "customerResponsibilities": "Customers are responsible for providing an accurate phone number, complete delivery address, and ensuring someone is available to receive the parcel during delivery."
+    },
+    "heroSlides": [],
+    "homepageSections": [
+      {
+        "id": "sec-hero",
+        "type": "hero",
+        "title": "Discover Elegance. Experience Quality.",
+        "subtitle": "Handcrafted Pakistani men's suiting, heritage unstitched cottons, and luxurious women's couture – tailored with integrity.",
+        "enabled": true,
+        "displayOrder": 1,
+        "ctaText": "SHOP MEN",
+        "ctaPath": "/men",
+        "imageUrl": "/src/assets/images/hero_palace_couple_1795364815886.jpg"
+      },
+      {
+        "id": "sec-men",
+        "type": "mens_collection",
+        "title": "Men's Collection",
+        "subtitle": "Tailored sherwanis, jamawar waistcoats, and heritage unstitched Giza cottons.",
+        "enabled": true,
+        "displayOrder": 2,
+        "ctaText": "VIEW ALL MEN'S",
+        "ctaPath": "/men"
+      },
+      {
+        "id": "sec-women",
+        "type": "womens_collection",
+        "title": "Women's Collection",
+        "subtitle": "Embroidered chanderi silks, breathable Swiss voile unstitched suits, velvet shawls, and festive couture.",
+        "enabled": true,
+        "displayOrder": 3,
+        "ctaText": "VIEW ALL WOMEN'S",
+        "ctaPath": "/women"
+      },
+      {
+        "id": "sec-curated",
+        "type": "curated_collections",
+        "title": "Curated Atelier Releases",
+        "subtitle": "Featured ensembles, new arrivals, house best sellers, and seasonal edits.",
+        "enabled": true,
+        "displayOrder": 4,
+        "ctaText": "VIEW COMPLETE CATALOG",
+        "ctaPath": "/shop"
+      },
+      {
+        "id": "sec-categories",
+        "type": "categories",
+        "title": "Signature Departments",
+        "subtitle": "Explore unstitched fabrics, ready-to-wear pret, and formal craftsmanship.",
+        "enabled": false,
+        "displayOrder": 5,
+        "ctaText": "BROWSE ALL",
+        "ctaPath": "/shop"
+      },
+      {
+        "id": "sec-promo",
+        "type": "promo_banner",
+        "title": "The Atelier Craftsmanship Edit",
+        "subtitle": "Every meter of Giza cotton, raw silk, and organza is milled and inspected in-house before reaching your wardrobe.",
+        "enabled": true,
+        "displayOrder": 6,
+        "ctaText": "OUR HERITAGE & CRAFT",
+        "ctaPath": "/about",
+        "imageUrl": "/src/assets/images/atelier_fabric_banner_1794846854530.jpg"
+      },
+      {
+        "id": "sec-reviews",
+        "type": "reviews",
+        "title": "Trusted Across Pakistan",
+        "subtitle": "Verified feedback from our Lahore, Karachi & Islamabad clientele.",
+        "enabled": true,
+        "displayOrder": 7
+      },
+      {
+        "id": "sec-lookbook",
+        "type": "lookbook",
+        "title": "The House Lookbook",
+        "subtitle": "Select any editorial frame to inspect garment specifications and sizing.",
+        "enabled": true,
+        "displayOrder": 8
+      },
+      {
+        "id": "sec-newsletter",
+        "type": "newsletter",
+        "title": "Receive Private Collection Previews",
+        "subtitle": "Be the first to know when limited-edition bridal formals, unstitched seasonal drops, and festive edits arrive.",
+        "enabled": true,
+        "displayOrder": 9,
+        "ctaText": "SUBSCRIBE"
+      }
+    ],
+    "seo": {
+      "homeTitle": "EHSAN COLLECTION — Luxury Pakistani Men's & Women's Fashion",
+      "homeDescription": "Discover Elegance. Experience Quality. Shop luxury Pakistani men's and women's unstitched suits, stitched ensembles, and formal couture at EHSAN COLLECTION.",
+      "ogImage": "/src/assets/images/hero_palace_couple_1795364815886.jpg",
+      "canonicalBaseUrl": "",
+      "robotsIndex": true,
+      "robotsFollow": true,
+      "robotsCustom": ""
+    },
+    "security": {
+      "sessionTtlHours": 168,
+      "maxFailedLogins": 5,
+      "lockoutMinutes": 15,
+      "requireStrongPasswords": true
+    },
+    "notificationPrefs": {
+      "onNewOrder": true,
+      "onNewCustomer": true,
+      "onNewInquiry": true,
+      "onLowStock": true,
+      "onNewReview": true,
+      "onSecurityEvent": true
+    },
+    "logoUrl": "",
+    "faviconUrl": "",
+    "maintenanceMode": false,
+    "maintenanceMessage": "Our atelier storefront is undergoing scheduled refinement. Please check back shortly or message our concierge on WhatsApp.",
+    "homepageBackground": "#FFFFFF",
+    "footerBackground": "",
+    "faqItems": [],
+    "brandColors": {
+      "primary": "#1A1A1A",
+      "accent": "#D4AF37",
+      "background": "#FFFDF9",
+      "surface": "#F5EFE2",
+      "text": "#111111"
+    },
+    "typography": {
+      "headingFont": "Playfair Display",
+      "bodyFont": "Inter"
+    },
+    "headerConfig": {
+      "showAnnouncement": true,
+      "showSearch": true,
+      "showAccount": true,
+      "showWishlist": true,
+      "showCart": true,
+      "layout": "centered",
+      "navItems": [
+        {
+          "id": "nav-1",
+          "label": "New Arrivals",
+          "to": "/shop?filter=new",
+          "enabled": true,
+          "displayOrder": 1,
+          "highlight": true
+        },
+        {
+          "id": "nav-2",
+          "label": "Men",
+          "to": "/men",
+          "enabled": true,
+          "displayOrder": 2
+        },
+        {
+          "id": "nav-3",
+          "label": "Women",
+          "to": "/women",
+          "enabled": true,
+          "displayOrder": 3
+        },
+        {
+          "id": "nav-4",
+          "label": "Best Sellers",
+          "to": "/shop?filter=bestsellers",
+          "enabled": true,
+          "displayOrder": 4
+        },
+        {
+          "id": "nav-5",
+          "label": "All Products",
+          "to": "/shop",
+          "enabled": true,
+          "displayOrder": 5
+        }
+      ]
+    },
+    "collections": [
+      {
+        "id": "col-men",
+        "name": "Men's Collection",
+        "slug": "men",
+        "description": "Tailored sherwanis, spun boski waistcoats, and Giza Egyptian cotton unstitched suiting.",
+        "imageUrl": "/src/assets/images/men_emerald_coat_1794846850512.jpg",
+        "filterType": "gender",
+        "gender": "men",
+        "categoryNames": [],
+        "displayOrder": 1,
+        "isActive": true
+      },
+      {
+        "id": "col-women",
+        "name": "Women's Collection",
+        "slug": "women",
+        "description": "Hand-embellished chanderi silks, breathable Swiss voiles, and bridal formal wear.",
+        "imageUrl": "/src/assets/images/women_emerald_suit_1794846851933.jpg",
+        "filterType": "gender",
+        "gender": "women",
+        "categoryNames": [],
+        "displayOrder": 2,
+        "isActive": true
+      },
+      {
+        "id": "col-new",
+        "name": "New Arrivals",
+        "slug": "new-arrivals",
+        "description": "Fresh seasonal editions crafted across Lahore and Karachi atelier looms.",
+        "imageUrl": "/src/assets/images/women_ivory_lawn_1794846852101.jpg",
+        "filterType": "new_arrivals",
+        "categoryNames": [],
+        "displayOrder": 3,
+        "isActive": true
+      },
+      {
+        "id": "col-ready-made",
+        "name": "Ready Made",
+        "slug": "ready-made",
+        "description": "Tailored pret, stitched suits, and signature ready-to-wear silhouettes.",
+        "imageUrl": "/src/assets/images/men_charcoal_kurta_1794846851424.jpg",
+        "filterType": "ready_made",
+        "categoryNames": [
+          "Men's Stitched Clothing",
+          "Men's Casual Wear",
+          "Women's Stitched Suits",
+          "Women's Formal Wear"
+        ],
+        "displayOrder": 4,
+        "isActive": true
+      },
+      {
+        "id": "col-all",
+        "name": "All Products",
+        "slug": "all-products",
+        "description": "Complete archive of men’s and women’s unstitched, pret, and bridal collections.",
+        "imageUrl": "/src/assets/images/hero_palace_couple_1795364815886.jpg",
+        "filterType": "all",
+        "categoryNames": [],
+        "displayOrder": 5,
+        "isActive": true
+      }
+    ],
+    "shippingConfig": {
+      "deliveryCharges": 350,
+      "freeDeliveryThreshold": 7500,
+      "estimatedDeliveryDays": "2-4 Working Days",
+      "deliveryLocations": [
+        "Lahore",
+        "Karachi",
+        "Islamabad"
+      ],
+      "codEnabled": true,
+      "enabledOrderStatuses": [
+        "NEW",
+        "CONFIRMED",
+        "SHIPPED",
+        "DELIVERED",
+        "CANCELLED"
+      ]
+    },
+    "rolePermissionsOverrides": {
+      "Store Manager": {
+        "collections": [
+          "view",
+          "create",
+          "edit"
+        ]
+      }
+    },
+    "dataVersion": 12
+  },
+  "orderSequence": 1004
+}

@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-cream-primary: #F8E8C8;
+  --color-burgundy-deep: #650B19;
+  --color-burgundy-dark: #4A0712;
+  --color-gold-luxury: #C99A35;
+  --color-ivory-soft: #FFF5E4;
+  --color-brown-dark: #35180F;
+}
+
+:root {
+  --brand-primary: #1A1A1A;
+  --brand-accent: #C59B38;
+  --brand-bg: #FFFFFF;
+  --brand-surface: #FAF8F3;
+  --brand-text: #1A1A1A;
+  --brand-heading-font: "Cormorant Garamond", Georgia, serif;
+  --brand-body-font: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--brand-body-font);
+    color: var(--brand-text);
+    background-color: var(--brand-bg);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, .font-editorial {
+    font-family: var(--brand-heading-font);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.hero-gold-lattice {
+  background-color: #FFFFFF;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64' fill='none'%3E%3Cpath d='M32 4L40 24L60 32L40 40L32 60L24 40L4 32L24 24L32 4Z' stroke='%23C99A35' stroke-opacity='0.14' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='6' stroke='%23C99A35' stroke-opacity='0.12' stroke-width='0.8'/%3E%3C/svg%3E");
+  background-size: 64px 64px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
